@@ -365,24 +365,45 @@ a:hover {
 
 /* Einstein quote on home */
 .hero-quote {
-  margin: 2.5rem 0 0;
-  padding: 1.25rem 1.75rem;
-  border-left: 3px solid var(--accent);
-  background: var(--card-bg);
-  border-radius: 0 10px 10px 0;
+  margin: 0 0 2.75rem;
+  padding: 2.25rem 2rem;
+  text-align: center;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  position: relative;
+}
+.hero-quote::before {
+  content: '\201C';
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 6rem;
+  line-height: 0;
+  position: absolute;
+  top: 2.25rem;
+  left: 50%;
+  transform: translateX(-50%);
+  color: var(--accent);
+  opacity: 0.15;
+  pointer-events: none;
 }
 .hero-quote p {
-  margin: 0 0 0.5rem;
-  font-size: 1rem;
+  margin: 0 auto 0.75rem;
+  max-width: 680px;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 1.35rem;
   font-style: italic;
+  font-weight: 500;
   color: var(--text-secondary);
-  line-height: 1.7;
+  line-height: 1.75;
+  letter-spacing: 0.01em;
 }
 .hero-quote cite {
-  font-size: 0.85rem;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.78rem;
   font-style: normal;
   font-weight: 600;
-  color: var(--text-muted);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
 }
 
 /* Quick-links section on home */
