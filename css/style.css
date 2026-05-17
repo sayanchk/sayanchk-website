@@ -363,6 +363,28 @@ a:hover {
   transform: translateY(-1px);
 }
 
+/* Einstein quote on home */
+.hero-quote {
+  margin: 2.5rem 0 0;
+  padding: 1.25rem 1.75rem;
+  border-left: 3px solid var(--accent);
+  background: var(--card-bg);
+  border-radius: 0 10px 10px 0;
+}
+.hero-quote p {
+  margin: 0 0 0.5rem;
+  font-size: 1rem;
+  font-style: italic;
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+.hero-quote cite {
+  font-size: 0.85rem;
+  font-style: normal;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
 /* Quick-links section on home */
 .section-divider {
   margin: 3rem 0;
